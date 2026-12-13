@@ -1,0 +1,90 @@
+[
+  {
+    "id": "1",
+    "title": "Airpods",
+    "category": "electronics",
+    "foundAt": "Library",
+    "dateFound": "2026-11-20",
+    "claimed": true
+  },
+  {
+    "id": "2",
+    "title": "Phone",
+    "category": "electronics",
+    "foundAt": "Canteen",
+    "dateFound": "2026-11-22",
+    "claimed": true
+  },
+  {
+    "id": "3",
+    "title": "Charger",
+    "category": "electronics",
+    "foundAt": "Open Space",
+    "dateFound": "2026-11-20",
+    "claimed": false
+  },
+  {
+    "id": "4",
+    "title": "Mouse",
+    "category": "electronics",
+    "foundAt": "Assembly Hall",
+    "dateFound": "2026-11-25",
+    "claimed": true
+  },
+  {
+    "id": "5",
+    "title": "Glasses",
+    "category": "accessories",
+    "foundAt": "Office",
+    "dateFound": "2026-11-17",
+    "claimed": false
+  },
+  {
+    "id": "6",
+    "title": "Cap",
+    "category": "accessories",
+    "foundAt": "Library",
+    "dateFound": "2026-11-15",
+    "claimed": true
+  },
+  {
+    "id": "7",
+    "title": "Watch",
+    "category": "electronics",
+    "foundAt": "Canteen",
+    "dateFound": "2026-11-21",
+    "claimed": false
+  },
+  {
+    "id": "8",
+    "title": "Ring",
+    "category": "accessories",
+    "foundAt": "Open Space",
+    "dateFound": "2026-11-20",
+    "claimed": true
+  },
+  {
+    "id": "9",
+    "title": "ID Card",
+    "category": "documents",
+    "foundAt": "Assembly Hall",
+    "dateFound": "2026-11-25",
+    "claimed": false
+  },
+  {
+    "id": "10",
+    "title": "T-shirt",
+    "category": "clothes",
+    "foundAt": "Office",
+    "dateFound": "2026-11-14",
+    "claimed": true
+  },
+  {
+    "title": "Blue backpack",
+    "category": "bags",
+    "foundAt": "Room C1.2",
+    "dateFound": "2025-11-04",
+    "claimed": false,
+    "id": "d07e6897-b82e-44b5-9ff7-a68e66d71f12"
+  }
+]

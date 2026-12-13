@@ -1,0 +1,14 @@
+{
+  "name": "first-assignment",
+  "version": "1.0.0",
+  "description": "This is my first assignment for Web Technologies 2",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [],
+  "author": "Temirlan Dosmukhambetov IT-2502",
+  "license": "ISC"
+}

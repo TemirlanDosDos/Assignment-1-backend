@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lost &amp; Found - AITU</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>Lost &amp; Found</h1>
+  <p>Items found on campus. Lost something? Check the list below.</p>
+</header>
+
+<main>
+  <section class="panel">
+    <h2>Report a found item</h2>
+    <form id="item-form" novalidate>
+      <label>
+        Title
+        <input type="text" name="title" placeholder="e.g. Black umbrella">
+      </label>
+
+      <label>
+        Category
+        <select name="category">
+          <option value="">-- choose --</option>
+          <option value="electronics">Electronics</option>
+          <option value="accessories">Accessories</option>
+          <option value="documents">Documents</option>
+          <option value="clothes">Clothes</option>
+          <option value="bags">Bags</option>
+          <option value="keys">Keys</option>
+          <option value="other">Other</option>
+        </select>
+      </label>
+
+      <label>
+        Found at
+        <input type="text" name="foundAt" placeholder="e.g. Library">
+      </label>
+
+      <label>
+        Date found
+        <input type="date" name="dateFound">
+      </label>
+
+      <label class="checkbox">
+        <input type="checkbox" name="claimed">
+        Already claimed by owner
+      </label>
+
+      <button type="submit">Add item</button>
+      <p id="form-message" class="message" hidden></p>
+    </form>
+  </section>
+
+  <section class="panel">
+    <div class="list-header">
+      <h2>Found items <span id="count"></span></h2>
+      <label>
+        Filter by category
+        <select id="category-filter">
+          <option value="">All categories</option>
+          <option value="electronics">Electronics</option>
+          <option value="accessories">Accessories</option>
+          <option value="documents">Documents</option>
+          <option value="clothes">Clothes</option>
+          <option value="bags">Bags</option>
+          <option value="keys">Keys</option>
+          <option value="other">Other</option>
+        </select>
+      </label>
+    </div>
+    <p id="list-message" class="message" hidden></p>
+    <ul id="items-list" class="cards"></ul>
+  </section>
+</main>
+
+<script src="/app.js"></script>
+</body>
+</html>
